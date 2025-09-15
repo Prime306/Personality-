@@ -1,0 +1,5 @@
+{
+  "name": "Food Personality",
+  "description": "Generate a fun personality description based on your name, favorite food, and favorite color.",
+  "requestFramePermissions": []
+}
